@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bbebc4acdad1aae13ec18c51abe99fcf",
+    "content-hash": "7791db0e9f8d16e05cfc0ebef2e9529a",
     "packages": [
         {
             "name": "adriaanzon/filament-passkeys",
@@ -7919,11 +7919,7 @@
                     "Sunmingyang\\FilamentKit\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Sunmingyang\\FilamentKit\\Tests\\": "tests/"
-                }
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -7938,10 +7934,11 @@
                 "passkeys"
             ],
             "support": {
-                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.2",
-                "issues": "https://github.com/sunmingyang/filament-kit/issues"
+                "issues": "https://github.com/sunmingyang/filament-kit/issues",
+                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.2"
             },
-            "time": "2026-12-06T05:21:49+00:00"
+            "time": "2026-12-06T05:21:49+00:00",
+            "published-time": "2026-12-06T07:04:07+00:00"
         },
         {
             "name": "symfony/clock",

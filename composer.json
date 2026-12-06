@@ -100,11 +100,5 @@
         }
     },
     "minimum-stability": "stable",
-    "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/sunmingyang/filament-kit"
-        }
-    ]
+    "prefer-stable": true
 }

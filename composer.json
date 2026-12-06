@@ -21,7 +21,7 @@
         "spatie/laravel-health": "^1.42",
         "spatie/laravel-schedule-monitor": "^4.3",
         "spatie/laravel-settings": "^3.10",
-        "sunmingyang/filament-kit": "@dev"
+        "sunmingyang/filament-kit": "^0.1"
     },
     "require-dev": {
         "dutchcodingcompany/filament-developer-logins": "^2.1",
@@ -101,12 +101,10 @@
     },
     "minimum-stability": "stable",
     "prefer-stable": true,
-    "repositories": [{
-        "name": "filament-kit",
-        "type": "path",
-        "url": "../packages/filament-kit",
-        "options": {
-            "symlink": true
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/sunmingyang/filament-kit"
         }
-    }]
+    ]
 }

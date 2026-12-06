@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f782dd3ac6835b40ab828eeac8cc45af",
+    "content-hash": "bbebc4acdad1aae13ec18c51abe99fcf",
     "packages": [
         {
             "name": "adriaanzon/filament-passkeys",
@@ -7869,11 +7869,17 @@
         },
         {
             "name": "sunmingyang/filament-kit",
-            "version": "dev-main",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sunmingyang/filament-kit.git",
+                "reference": "f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13"
+            },
             "dist": {
-                "type": "path",
-                "url": "../packages/filament-kit",
-                "reference": "fa14caf786d20e93104fd80882f62fd9a983c22f"
+                "type": "zip",
+                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13",
+                "reference": "f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13",
+                "shasum": ""
             },
             "require": {
                 "filament/filament": "^5.0",
@@ -7931,10 +7937,11 @@
                 "octane",
                 "passkeys"
             ],
-            "transport-options": {
-                "symlink": true,
-                "relative": true
-            }
+            "support": {
+                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.0",
+                "issues": "https://github.com/sunmingyang/filament-kit/issues"
+            },
+            "time": "2026-12-06T03:59:31+00:00"
         },
         {
             "name": "symfony/clock",
@@ -15360,9 +15367,7 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {
-        "sunmingyang/filament-kit": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {

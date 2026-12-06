@@ -7869,16 +7869,16 @@
         },
         {
             "name": "sunmingyang/filament-kit",
-            "version": "v0.1.0",
+            "version": "v0.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sunmingyang/filament-kit.git",
-                "reference": "f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13"
+                "reference": "c5d06d73124db5ae29e9c5a56f514fa72c1c6b76"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13",
-                "reference": "f02e042b05bc1e95f7f5eda2a4b6e2cf938abf13",
+                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/c5d06d73124db5ae29e9c5a56f514fa72c1c6b76",
+                "reference": "c5d06d73124db5ae29e9c5a56f514fa72c1c6b76",
                 "shasum": ""
             },
             "require": {
@@ -7938,10 +7938,10 @@
                 "passkeys"
             ],
             "support": {
-                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.0",
+                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.1",
                 "issues": "https://github.com/sunmingyang/filament-kit/issues"
             },
-            "time": "2026-12-06T03:59:31+00:00"
+            "time": "2026-12-06T05:12:44+00:00"
         },
         {
             "name": "symfony/clock",

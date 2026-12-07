@@ -21,7 +21,7 @@
         "spatie/laravel-health": "^1.42",
         "spatie/laravel-schedule-monitor": "^4.3",
         "spatie/laravel-settings": "^3.10",
-        "sunmingyang/filament-kit": "^0.1"
+        "sunmingyang/filament-kit": "^0.2"
     },
     "require-dev": {
         "dutchcodingcompany/filament-developer-logins": "^2.1",

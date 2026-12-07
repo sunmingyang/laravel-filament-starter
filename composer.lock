@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7791db0e9f8d16e05cfc0ebef2e9529a",
+    "content-hash": "9c92d533eb53a14ca7292f6588dd9335",
     "packages": [
         {
             "name": "adriaanzon/filament-passkeys",
@@ -7869,16 +7869,16 @@
         },
         {
             "name": "sunmingyang/filament-kit",
-            "version": "v0.1.2",
+            "version": "v0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sunmingyang/filament-kit.git",
-                "reference": "a4c2e453949da8b11fd1c3aa13f23622b6937f5f"
+                "reference": "99441ce9ab24f15193e97916d7c7b631307d383c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/a4c2e453949da8b11fd1c3aa13f23622b6937f5f",
-                "reference": "a4c2e453949da8b11fd1c3aa13f23622b6937f5f",
+                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/99441ce9ab24f15193e97916d7c7b631307d383c",
+                "reference": "99441ce9ab24f15193e97916d7c7b631307d383c",
                 "shasum": ""
             },
             "require": {
@@ -7935,10 +7935,10 @@
             ],
             "support": {
                 "issues": "https://github.com/sunmingyang/filament-kit/issues",
-                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.1.2"
+                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.2.0"
             },
-            "time": "2026-12-06T05:21:49+00:00",
-            "published-time": "2026-12-06T07:04:07+00:00"
+            "time": "2026-12-06T23:14:56+00:00",
+            "published-time": "2026-12-06T23:15:04+00:00"
         },
         {
             "name": "symfony/clock",

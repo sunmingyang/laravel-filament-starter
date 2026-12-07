@@ -19,4 +19,8 @@ php artisan migrate
 php artisan test
 ```
 
-> **发布 `sunmingyang/filament-kit` 到 Packagist 后**：删除 `composer.json` 中的 `repositories.filament-kit` 并将 `"sunmingyang/filament-kit"` 约束改为 `"^1.0"` 即可脱离本地路径依赖。
+## 统一蓝绿部署（Fleet）
+
+仓库内置 `.fleet.yml` 模板，初始化新项目后按目标主机修改 `app` 与 `envs.*.network`，即可通过 `~/code/fleet/bin/fleet deploy <repo> <env>` 执行零停机蓝绿发布与 `fleet logs --trace-id=...` 排障。
+
+> `sunmingyang/filament-kit` 已发布至 Packagist（`^0.2`），内置 `AttachTraceId` 中间件与 `JsonStderrChannel` 单行 JSON 日志通道。

@@ -1,0 +1,17 @@
+app: starter-app
+dockerfile: deploy/Dockerfile
+context: .
+port: 80
+health: /up
+migrate: php artisan migrate --force
+roles:
+  all: {}
+envs:
+  staging:
+    network: deploy_default
+    hosts:
+      all: [shield-singapore]
+  prod:
+    network: deploy_default
+    hosts:
+      all: [roadhouse-prod]

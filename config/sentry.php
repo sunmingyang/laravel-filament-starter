@@ -13,5 +13,8 @@ return [
     'send_default_pii' => false,
     'before_send' => [SentryEventScrubber::class, 'beforeSend'],
     'before_send_transaction' => [SentryEventScrubber::class, 'beforeSend'],
-    'ignore_transactions' => ['/up'],
+    'ignore_transactions' => [
+        '/up',
+        '/^\/(horizon|telescope|log-viewer|_debugbar)(\/|$)/',
+    ],
 ];

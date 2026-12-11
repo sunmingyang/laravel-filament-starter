@@ -22,9 +22,24 @@ class ConsoleSettings extends Settings implements ConsoleGuardSettings, Observab
 
     public ?string $telescope_enabled_until = null;
 
+    public ?string $message_pusher_endpoint = null;
+
+    public ?string $message_pusher_token = null;
+
     public static function group(): string
     {
         return 'console';
+    }
+
+    /**
+     * @return array<int, string>
+     */
+    public static function encrypted(): array
+    {
+        return [
+            'message_pusher_endpoint',
+            'message_pusher_token',
+        ];
     }
 
     public function entryPath(): string

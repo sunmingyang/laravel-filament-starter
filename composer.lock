@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9c92d533eb53a14ca7292f6588dd9335",
+    "content-hash": "1b0daba51a537e9e14aaf579cec2f3d4",
     "packages": [
         {
             "name": "adriaanzon/filament-passkeys",
@@ -7869,16 +7869,16 @@
         },
         {
             "name": "sunmingyang/filament-kit",
-            "version": "v0.2.0",
+            "version": "v0.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sunmingyang/filament-kit.git",
-                "reference": "99441ce9ab24f15193e97916d7c7b631307d383c"
+                "reference": "8f75ce392e4089aebdf27ec340cda8846feeac70"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/99441ce9ab24f15193e97916d7c7b631307d383c",
-                "reference": "99441ce9ab24f15193e97916d7c7b631307d383c",
+                "url": "https://api.github.com/repos/sunmingyang/filament-kit/zipball/8f75ce392e4089aebdf27ec340cda8846feeac70",
+                "reference": "8f75ce392e4089aebdf27ec340cda8846feeac70",
                 "shasum": ""
             },
             "require": {
@@ -7886,6 +7886,7 @@
                 "illuminate/contracts": "^12.0 || ^13.0",
                 "illuminate/http": "^12.0 || ^13.0",
                 "illuminate/support": "^12.0 || ^13.0",
+                "monolog/monolog": "^3.0",
                 "php": "^8.4"
             },
             "require-dev": {
@@ -7935,10 +7936,61 @@
             ],
             "support": {
                 "issues": "https://github.com/sunmingyang/filament-kit/issues",
-                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.2.0"
+                "source": "https://github.com/sunmingyang/filament-kit/tree/v0.2.1"
             },
-            "time": "2026-12-06T23:14:56+00:00",
-            "published-time": "2026-12-06T23:15:04+00:00"
+            "time": "2026-12-07T02:09:37+00:00",
+            "published-time": "2026-12-07T02:26:49+00:00"
+        },
+        {
+            "name": "sunmingyang/laravel-message-pusher",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sunmingyang/laravel-message-pusher.git",
+                "reference": "b67b67d9912b9afc8ebb58004e470fa8ec7e9207"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/sunmingyang/laravel-message-pusher/zipball/b67b67d9912b9afc8ebb58004e470fa8ec7e9207",
+                "reference": "b67b67d9912b9afc8ebb58004e470fa8ec7e9207",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/cache": "^12.0 || ^13.0",
+                "illuminate/http": "^12.0 || ^13.0",
+                "illuminate/notifications": "^12.0 || ^13.0",
+                "illuminate/queue": "^12.0 || ^13.0",
+                "illuminate/support": "^12.0 || ^13.0",
+                "php": "^8.4",
+                "symfony/http-foundation": "^7.0 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^11.5 || ^12.5"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Sunmingyang\\MessagePusher\\MessagePusherServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Sunmingyang\\MessagePusher\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "SSRF-safe Laravel notification channel and queued client for self-hosted message-pusher (Bark / WeCom / Email).",
+            "support": {
+                "issues": "https://github.com/sunmingyang/laravel-message-pusher/issues",
+                "source": "https://github.com/sunmingyang/laravel-message-pusher/tree/v0.1.0"
+            },
+            "time": "2026-12-06T14:49:16+00:00",
+            "published-time": "2026-12-06T14:58:32+00:00"
         },
         {
             "name": "symfony/clock",

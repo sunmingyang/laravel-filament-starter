@@ -31,6 +31,7 @@ RUN rm -f bootstrap/cache/*.php \
     && composer dump-autoload --optimize --no-dev \
     && php artisan package:discover --ansi \
     && php artisan filament:assets --ansi \
+    && php artisan icons:cache --ansi \
     && test -s public/css/filament/filament/app.css \
     && test -s public/js/filament/filament/app.js
 

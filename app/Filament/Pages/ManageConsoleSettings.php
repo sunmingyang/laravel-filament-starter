@@ -20,7 +20,7 @@ class ManageConsoleSettings extends SettingsPage
 {
     protected static string $settings = ConsoleSettings::class;
 
-    protected static string|\BackedEnum|null $navigationIcon = 'heroicon-o-cog-6-tooth';
+    protected static string|\BackedEnum|null $navigationIcon = 'lucide-sliders-horizontal';
 
     protected static ?int $navigationSort = 900;
 
@@ -52,7 +52,7 @@ class ManageConsoleSettings extends SettingsPage
             ...ConsoleSettingsSchema::make(static fn () => app(ConsoleSettings::class)->telescopeEnabledUntil()),
             Section::make(__('消息推送（message-pusher）'))
                 ->description(__('告警与运维通知推送通道配置（加密存储于数据库，严禁写入 .env）'))
-                ->icon('heroicon-o-bell-alert')
+                ->icon('lucide-bell-ring')
                 ->schema([
                     Grid::make(2)->schema([
                         TextInput::make('message_pusher_endpoint')
@@ -89,7 +89,7 @@ class ManageConsoleSettings extends SettingsPage
         return [
             Action::make('enableTelescopeWindow')
                 ->label('临时开启 Telescope（30 分钟）')
-                ->icon('heroicon-o-play')
+                ->icon('lucide-play')
                 ->color('warning')
                 ->action(function (): void {
                     $settings = app(ConsoleSettings::class);
@@ -103,7 +103,7 @@ class ManageConsoleSettings extends SettingsPage
                 }),
             Action::make('disableTelescopeWindow')
                 ->label('立即关闭 Telescope')
-                ->icon('heroicon-o-stop')
+                ->icon('lucide-square')
                 ->color('gray')
                 ->action(function (): void {
                     $settings = app(ConsoleSettings::class);

@@ -6,6 +6,7 @@ namespace App\Providers\Filament;
 
 use AdriaanZon\FilamentPasskeys\FilamentPasskeysPlugin;
 use App\Http\Middleware\SetConsoleLocale;
+use App\Support\IconPreset;
 use BezhanSalleh\FilamentShield\FilamentShieldPlugin;
 use DutchCodingCompany\FilamentDeveloperLogins\FilamentDeveloperLoginsPlugin;
 use Filament\Http\Middleware\Authenticate;
@@ -29,6 +30,13 @@ use Sunmingyang\FilamentKit\Security\ConsoleHostPolicy;
 
 class AdminPanelProvider extends PanelProvider
 {
+    public function register(): void
+    {
+        parent::register();
+
+        IconPreset::register();
+    }
+
     public function boot(): void
     {
         PanelDefaults::configure();
@@ -65,6 +73,7 @@ class AdminPanelProvider extends PanelProvider
             ->path(app(ConsoleHostPolicy::class)->resolveEntryPath())
             ->login()
             ->colors(['primary' => Color::Amber])
+            ->icons(IconPreset::aliases())
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
             ->pages([Dashboard::class])
